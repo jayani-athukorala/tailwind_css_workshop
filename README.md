@@ -43,10 +43,13 @@ It showcases a minimal, structured aesthetic with a strong focus on visual hiera
 ---
 
 ## 📂 Project Structure
+
+```
 tailwind-css-workshop/
 │
 ├── index.html
 └── images/
+```
 
 ## 💡 Design Highlights
 
@@ -60,6 +63,6 @@ tailwind-css-workshop/
 
 ## 📸 Live Demo
 
-```
+This is a landing page, hosted on GitHub Pages:
 
-```
+[L U X E R A](https://jayani-athukorala.github.io/tailwind_css_workshop/)
